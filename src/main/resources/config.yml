@@ -1,0 +1,7 @@
+# PersonalKeepInventory Configuration
+
+# Send a message to the player when they die and keep their inventory
+notify-on-death: true
+
+# Notify players when their keep inventory status is changed by an admin
+notify-player: true
