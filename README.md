@@ -19,20 +19,6 @@
    ### 📋 Requirements
    - Minecraft Server (Spigot/Paper/Bukkit) 1.16+
    - Java 17+
-   
-   ### 📚 Documentation
-   See [README.md](https://github.com/PonasKoksas/PersonalKeepInventory#readme) for complete documentation.
-```
-6. **Scroll down to "Attach binaries"**
-7. **Drag and drop** `PersonalKeepInventory-1.0.0.jar` (the file you downloaded earlier)
-8. **Wait for upload** (progress bar)
-9. **Click "Publish release"**
-
----
-
-## 🎉 Done! Your Plugin is on GitHub!
-
-Your plugin will be live at:
 
 **Repository:**
 ```
