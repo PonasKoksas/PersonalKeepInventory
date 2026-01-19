@@ -1,0 +1,25 @@
+name: PersonalKeepInventory
+version: 1.0.0
+main: com.yourname.personalkeepinventory.PersonalKeepInventory
+api-version: 1.20
+author: YourName
+description: Per-player keep inventory management plugin
+
+commands:
+  pki:
+    description: Main command for PersonalKeepInventory
+    usage: |
+      /<command> enable <player> - Enable keep inventory for a player
+      /<command> disable <player> - Disable keep inventory for a player
+      /<command> toggle <player> - Toggle keep inventory for a player
+      /<command> check <player> - Check player's status
+      /<command> list - List all players with keep inventory
+      /<command> reload - Reload configuration
+      /<command> help - Show help
+    permission: personalkeepinventory.admin
+    aliases: [personalkeepinventory, keepinv, ki]
+
+permissions:
+  personalkeepinventory.admin:
+    description: Allows access to all PersonalKeepInventory commands
+    default: op
